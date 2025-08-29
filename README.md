@@ -33,10 +33,11 @@ No backend, no API keys — just React + free APIs.
 2. **Install dependencies**
  ```bash
    npm install
-
+```
 4. **Run locally**
+```bash
    npm run dev
-
+```
 📡 APIs Used
 
 REST Countries
@@ -44,4 +45,5 @@ REST Countries
 
 WorldTimeAPI
  → fetch current time for each timezone.
+
 
