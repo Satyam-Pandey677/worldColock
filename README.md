@@ -31,9 +31,10 @@ No backend, no API keys — just React + free APIs.
    cd world-clock
 
 2. **Install dependencies**
+ ```bash
    npm install
 
-3. **Run locally**
+4. **Run locally**
    npm run dev
 
 📡 APIs Used
@@ -43,3 +44,4 @@ REST Countries
 
 WorldTimeAPI
  → fetch current time for each timezone.
+
